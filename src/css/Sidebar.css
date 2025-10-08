@@ -1,0 +1,45 @@
+.sidebar {
+  width: 180px;
+  background: #191f2d;
+  color: #e1e3e8;
+  padding: 24px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.sidebar-title {
+  font-size: 1.1em;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  width: 100%;
+}
+.sidebar ul li {
+  padding: 12px 24px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.sidebar ul li.selected, .sidebar ul li:hover {
+  background: #283447;
+  color: #fff;
+  border-radius: 4px;
+}
+
+.sidebar-profile-image-wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 20px 0;
+}
+
+.sidebar-profile-image {
+  width: 100px;    /* Adjust size as desired */
+  height: 100px;   /* Keep width and height equal */
+  border-radius: 50%; /* Makes it perfectly round */
+  object-fit: cover;   /* Cover to maintain aspect ratio */
+  border: 2px solid #ccc; /* Optional border */
+}
+

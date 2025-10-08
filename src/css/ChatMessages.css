@@ -1,0 +1,60 @@
+/* .chat-messages {
+  flex: 1;
+  overflow-y: auto;
+  margin-bottom: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+} */
+.chat-bubble {
+  max-width: 80%;
+  padding: 10px 16px;
+  border-radius: 20px;
+  font-size: 1em;
+}
+.user-bubble {
+  align-self: flex-end;
+  background: #4158d0;
+  color: #fff;
+}
+.ai-bubble {
+  align-self: flex-start;
+  background: #f1f2fa;
+  color: #222;
+}
+.chat-messages {
+  flex: 1;
+  /* max-height: 280px;  */
+  max-height: 400px;       /* Or any value to fit your layout */
+  min-height: 100px;
+  overflow-y: auto;
+  margin-bottom: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-right: 8px;       /* Optional, so content doesn't hide under scrollbar */
+}
+
+.chat-messages::-webkit-scrollbar {
+  width: 6px;
+  background: #f2f4fa;
+  border-radius: 6px;
+}
+
+.chat-messages::-webkit-scrollbar-thumb {
+  background: #c3c6e0;
+  border-radius: 6px;
+}
+
+.typing-loader {
+  font-size: 24px;
+  animation: blink 1.4s infinite both;
+}
+
+@keyframes blink {
+  0%, 20% { opacity: 0; }
+  50% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+
